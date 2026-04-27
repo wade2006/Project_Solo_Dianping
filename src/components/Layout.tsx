@@ -1,7 +1,7 @@
 import { Outlet, Link } from 'react-router-dom';
 import { useAuthStore } from '../store/useAuthStore';
 import { useEffect } from 'react';
-import { Store, User, LogOut, Settings } from 'lucide-react';
+import { Store, User, LogOut, Settings, BookOpen } from 'lucide-react';
 
 export default function Layout() {
   const { user, initialize, signOut, loading } = useAuthStore();
@@ -31,6 +31,10 @@ export default function Layout() {
           </Link>
 
           <nav className="flex items-center gap-6">
+            <Link to="/learn/bubble-sort" className="hidden md:inline-flex items-center gap-2 text-gray-600 hover:text-orange-500 transition-colors font-medium">
+              <BookOpen className="w-4 h-4" />
+              冒泡排序
+            </Link>
             {user ? (
               <div className="flex items-center gap-4">
                 <Link to="/profile" className="flex items-center gap-2 text-gray-600 hover:text-orange-500 transition-colors">

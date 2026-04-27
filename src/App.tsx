@@ -9,6 +9,7 @@ import Login from './pages/Login';
 import Register from './pages/Register';
 import AdminDashboard from './pages/admin/AdminDashboard';
 import ProtectedRoute from './components/ProtectedRoute';
+import BubbleSort from './pages/BubbleSort';
 
 function App() {
   return (
@@ -18,6 +19,7 @@ function App() {
           <Route index element={<Home />} />
           <Route path="search" element={<Search />} />
           <Route path="merchant/:id" element={<MerchantDetail />} />
+          <Route path="learn/bubble-sort" element={<BubbleSort />} />
           <Route path="login" element={<Login />} />
           <Route path="register" element={<Register />} />
 
